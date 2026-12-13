@@ -14,7 +14,6 @@ import java.util.Optional;
 
 @Mixin(BundleItem.class)
 public abstract class BundleItemMixin {
-
     @Inject(at = @At("HEAD"), method = "getMatchingItem", cancellable = true)
     private static void silly_oddities$getMatchingItem(ItemStack stack, ListTag list, CallbackInfoReturnable<Optional<CompoundTag>> cir) {
         if (stack.is(SillyOdditiesItemTags.BUNDLES)) {

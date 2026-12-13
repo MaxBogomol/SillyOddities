@@ -14,7 +14,6 @@ import javax.annotation.Nonnull;
 
 @JeiPlugin
 public class SillyOdditiesJei implements IModPlugin {
-
     @Nonnull
     @Override
     public ResourceLocation getPluginUid() {

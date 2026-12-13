@@ -13,7 +13,6 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import javax.annotation.Nonnull;
 
 public class LeafLitterBlock extends PinkPetalsBlock {
-
     public static VoxelShape SHAPE = Block.box(0,0,0,16,1,16);
 
     public LeafLitterBlock(Properties properties) {

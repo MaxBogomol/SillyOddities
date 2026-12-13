@@ -22,7 +22,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(HorseArmorLayer.class)
 public abstract class HorseArmorLayerMixin {
-
     @Unique
     private static final ResourceLocation LEATHER_HORSE_ARMOR_OVERLAY_LOCATION = new ResourceLocation("textures/entity/horse/armor/horse_armor_leather_overlay.png");
 

@@ -10,7 +10,6 @@ import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 
 public class CopperDoorBlock extends DoorBlock {
-
     public CopperDoorBlock(Properties properties, BlockSetType type) {
         super(properties, type);
     }

@@ -21,7 +21,6 @@ import net.minecraftforge.registries.IForgeRegistry;
 import java.util.List;
 
 public class NothingItemModel extends CustomModel {
-
     public NothingItemModel(BakedModel baseModel, CustomItemOverrides itemOverrides) {
         super(baseModel, itemOverrides);
     }

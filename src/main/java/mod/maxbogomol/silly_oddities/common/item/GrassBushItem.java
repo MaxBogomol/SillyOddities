@@ -9,7 +9,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class GrassBushItem extends BlockItem {
-
     public GrassBushItem(Block block, Properties properties) {
         super(block, properties);
     }

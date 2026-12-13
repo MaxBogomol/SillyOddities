@@ -18,7 +18,6 @@ import net.minecraft.world.level.Level;
 import javax.annotation.Nullable;
 
 public class BundleShapelessRecipe extends ShapelessRecipe {
-
     public BundleShapelessRecipe(ResourceLocation id, String group, CraftingBookCategory category, ItemStack result, NonNullList<Ingredient> ingredients) {
         super(id, group, category, result, ingredients);
     }
@@ -86,9 +85,7 @@ public class BundleShapelessRecipe extends ShapelessRecipe {
             NonNullList<Ingredient> nonNullList = NonNullList.create();
             for (int i = 0; i < ingredientArray.size(); ++i) {
                 Ingredient ingredient = Ingredient.fromJson(ingredientArray.get(i), false);
-                if (true || !ingredient.isEmpty()) {
-                    nonNullList.add(ingredient);
-                }
+                nonNullList.add(ingredient);
             }
             return nonNullList;
         }

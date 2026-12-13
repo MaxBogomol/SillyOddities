@@ -10,7 +10,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(SpawnEggItem.class)
 public abstract class SpawnEggItemMixin {
-
     @Inject(at = @At("HEAD"), method = "getColor", cancellable = true)
     private void silly_oddities$getColor(int tintIndex, CallbackInfoReturnable<Integer> cir) {
         if (SillyOdditiesClientConfig.SPAWN_EGGS_RESOURCEPACK.get()) {

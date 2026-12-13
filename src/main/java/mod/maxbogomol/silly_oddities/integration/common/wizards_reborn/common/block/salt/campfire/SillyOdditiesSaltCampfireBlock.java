@@ -7,7 +7,6 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class SillyOdditiesSaltCampfireBlock extends SaltCampfireBlock {
-
     public SillyOdditiesSaltCampfireBlock(Properties properties) {
         super(properties);
     }

@@ -7,7 +7,6 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class SillyOdditiesSteamCasingBlock extends SteamCasingBlock {
-
     public SillyOdditiesSteamCasingBlock(Properties properties) {
         super(properties);
     }

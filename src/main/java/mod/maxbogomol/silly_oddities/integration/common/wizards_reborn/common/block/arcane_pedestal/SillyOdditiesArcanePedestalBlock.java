@@ -7,7 +7,6 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class SillyOdditiesArcanePedestalBlock extends ArcanePedestalBlock {
-
     public SillyOdditiesArcanePedestalBlock(Properties properties) {
         super(properties);
     }

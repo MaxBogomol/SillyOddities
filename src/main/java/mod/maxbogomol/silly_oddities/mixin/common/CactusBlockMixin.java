@@ -13,7 +13,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(CactusBlock.class)
 public abstract class CactusBlockMixin {
-
     @Inject(at = @At("HEAD"), method = "randomTick")
     private void silly_oddities$randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random, CallbackInfo ci) {
         CactusBlock self = (CactusBlock) ((Object) this);

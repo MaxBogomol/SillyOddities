@@ -20,7 +20,6 @@ import java.awt.*;
 import java.util.function.Consumer;
 
 public class FireflyBushBlock extends GrassBushBlock {
-
     public static Color fireflyColor = new Color(204, 255, 88);
 
     public FireflyBushBlock(Properties properties) {

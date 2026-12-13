@@ -21,12 +21,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class SillyOdditiesResourcePacks {
-
     public static List<Item> eggItems = new ArrayList<>();
 
     @Mod.EventBusSubscriber(modid = SillyOddities.MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
     public static class ClientRegistryEvents {
-
         @SubscribeEvent
         public static void addPackFinders(AddPackFindersEvent event) {
             if (event.getPackType() == PackType.CLIENT_RESOURCES) {

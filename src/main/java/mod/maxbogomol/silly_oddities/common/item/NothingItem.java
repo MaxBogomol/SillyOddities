@@ -17,7 +17,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class NothingItem extends SillyOdditiesRenderItem {
-
     public static List<ItemStack> items = new ArrayList<>();
     public static int itemNumber = 0;
 

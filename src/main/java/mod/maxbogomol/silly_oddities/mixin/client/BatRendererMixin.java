@@ -16,7 +16,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(BatRenderer.class)
 public abstract class BatRendererMixin extends MobRenderer<Bat, BatModel> {
-
     public BatRendererMixin(EntityRendererProvider.Context context, BatModel model, float shadowRadius) {
         super(context, model, shadowRadius);
     }

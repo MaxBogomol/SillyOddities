@@ -14,7 +14,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.common.ForgeHooks;
 
 public class CactusFlowerBlock extends GrassBushBlock {
-
     public CactusFlowerBlock(Properties properties) {
         super(properties);
     }

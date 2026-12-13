@@ -9,7 +9,6 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class ShortDryGrassBlock extends GrassBushBlock {
-
     public ShortDryGrassBlock(Properties properties) {
         super(properties);
     }

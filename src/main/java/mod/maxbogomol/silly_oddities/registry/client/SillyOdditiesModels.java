@@ -24,7 +24,6 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import java.util.Map;
 
 public class SillyOdditiesModels {
-
     public static ModelLayerLocation SILLY_BAT_LAYER = addLayer("silly");
 
     public static SillyOdditiesItemRenderer itemRenderer;

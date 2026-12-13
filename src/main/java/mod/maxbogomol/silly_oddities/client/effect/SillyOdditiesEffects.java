@@ -18,7 +18,6 @@ import java.util.Random;
 import java.util.function.Consumer;
 
 public class SillyOdditiesEffects {
-
     public static Color fireflyColor = new Color(204, 255, 88);
 
     public static Random random = new Random();

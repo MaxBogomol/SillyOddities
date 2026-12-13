@@ -18,7 +18,6 @@ import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 
 public class SillyOdditiesClientEvents {
-
     public static final ResourceLocation AIR_EMPTY_LOCATION = new ResourceLocation(SillyOddities.MOD_ID, "textures/gui/hud/air_empty.png");
 
     @SubscribeEvent

@@ -9,7 +9,6 @@ import net.minecraft.server.packs.resources.SimplePreparableReloadListener;
 import net.minecraft.util.profiling.ProfilerFiller;
 
 public class SillyOdditiesResourcePacksReloadListener extends SimplePreparableReloadListener<Object> {
-
     @Override
     protected Object prepare(ResourceManager resourceManager, ProfilerFiller profiler) {
         if (SillyOdditiesClientConfig.AUTO_RESOURCEPACK_CONFIG.get()) {

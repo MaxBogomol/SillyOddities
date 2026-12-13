@@ -10,7 +10,6 @@ import net.minecraftforge.client.extensions.common.IClientItemExtensions;
 import java.util.function.Consumer;
 
 public class SillyOdditiesRenderItem extends Item {
-
     public SillyOdditiesRenderItem(Properties properties) {
         super(properties);
     }

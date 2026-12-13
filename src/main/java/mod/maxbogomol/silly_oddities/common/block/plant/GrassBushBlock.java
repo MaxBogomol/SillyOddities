@@ -13,7 +13,6 @@ import net.minecraft.world.level.block.DeadBushBlock;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class GrassBushBlock extends DeadBushBlock implements BonemealableBlock {
-
     public GrassBushBlock(Properties properties) {
         super(properties);
     }
