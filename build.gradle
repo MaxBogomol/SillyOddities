@@ -97,6 +97,7 @@ dependencies {
     implementation fg.deobf("curse.maven:another-furniture-610492:${another_furniture_version}")
     implementation fg.deobf("curse.maven:hearth-and-home-849364:${hearth_and_home_version}")
 
+    runtimeOnly fg.deobf("net.mezzdev.config:mezz_config-${minecraft_version}-forge:${mezz_config_version}")
     runtimeOnly fg.deobf("curse.maven:embeddium-908741:${embeddium_version}")
     runtimeOnly fg.deobf("curse.maven:oculus-581495:${oculus_version}")
     runtimeOnly fg.deobf("curse.maven:fusion-connected-textures-854949:${fusion_version}")
